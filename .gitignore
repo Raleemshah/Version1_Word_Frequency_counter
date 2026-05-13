@@ -1,0 +1,87 @@
+# ─── Build Output ───────────────────────────────────────────
+bin/
+obj/
+
+# ─── Visual Studio Files ────────────────────────────────────
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# ─── Rider IDE ──────────────────────────────────────────────
+.idea/
+*.sln.iml
+
+# ─── VS Code ────────────────────────────────────────────────
+.vscode/
+
+# ─── .NET Core ──────────────────────────────────────────────
+project.lock.json
+project.fragment.lock.json
+artifacts/
+**/Properties/launchSettings.json
+
+# ─── NuGet ──────────────────────────────────────────────────
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+NuGet.Config
+
+# ─── Test Results ───────────────────────────────────────────
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+coverage*/
+[Tt]est[Rr]esult*/
+
+# ─── Publish Output ─────────────────────────────────────────
+publish/
+**/publish/
+*.pubxml
+*.pubxml.user
+
+# ─── Logs & Temp ────────────────────────────────────────────
+*.log
+*.tmp
+*.temp
+[Ll]og/
+[Ll]ogs/
+
+# ─── OS Files ───────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ─── Secrets & Environment ──────────────────────────────────
+*.env
+.env
+appsettings.Development.json
+appsettings.Local.json
+secrets.json
+**/secrets.json
+
+# ─── Entity Framework Migrations (optional — remove if needed)
+# Migrations/
+
+# ─── Docker ─────────────────────────────────────────────────
+docker-compose.override.yml
+
+# ─── Crash Dumps ────────────────────────────────────────────
+*.dmp
+
+*.mdmp
+# ─── OS Files ───────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Mac OS metadata & dump files
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+.AppleDouble
+.LSOverrideDirectory
