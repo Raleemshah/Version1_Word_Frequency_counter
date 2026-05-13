@@ -1,0 +1,14 @@
+/Volumes/Crucial X9/University/Coursework/SEM-2/OOP/c#/WordFrequencyCounter_v1/obj/Debug/net10.0/WordFrequencyCounter_v1.GeneratedMSBuildEditorConfig.editorconfig
+/Volumes/Crucial X9/University/Coursework/SEM-2/OOP/c#/WordFrequencyCounter_v1/obj/Debug/net10.0/WordFrequencyCounter_v1.AssemblyInfoInputs.cache
+/Volumes/Crucial X9/University/Coursework/SEM-2/OOP/c#/WordFrequencyCounter_v1/obj/Debug/net10.0/WordFrequencyCounter_v1.AssemblyInfo.cs
+/Volumes/Crucial X9/University/Coursework/SEM-2/OOP/c#/WordFrequencyCounter_v1/obj/Debug/net10.0/WordFrequencyCounter_v1.csproj.CoreCompileInputs.cache
+/Volumes/Crucial X9/University/Coursework/SEM-2/OOP/c#/WordFrequencyCounter_v1/bin/Debug/net10.0/WordFrequencyCounter_v1
+/Volumes/Crucial X9/University/Coursework/SEM-2/OOP/c#/WordFrequencyCounter_v1/bin/Debug/net10.0/WordFrequencyCounter_v1.deps.json
+/Volumes/Crucial X9/University/Coursework/SEM-2/OOP/c#/WordFrequencyCounter_v1/bin/Debug/net10.0/WordFrequencyCounter_v1.runtimeconfig.json
+/Volumes/Crucial X9/University/Coursework/SEM-2/OOP/c#/WordFrequencyCounter_v1/bin/Debug/net10.0/WordFrequencyCounter_v1.dll
+/Volumes/Crucial X9/University/Coursework/SEM-2/OOP/c#/WordFrequencyCounter_v1/bin/Debug/net10.0/WordFrequencyCounter_v1.pdb
+/Volumes/Crucial X9/University/Coursework/SEM-2/OOP/c#/WordFrequencyCounter_v1/obj/Debug/net10.0/WordFrequencyCounter_v1.dll
+/Volumes/Crucial X9/University/Coursework/SEM-2/OOP/c#/WordFrequencyCounter_v1/obj/Debug/net10.0/refint/WordFrequencyCounter_v1.dll
+/Volumes/Crucial X9/University/Coursework/SEM-2/OOP/c#/WordFrequencyCounter_v1/obj/Debug/net10.0/WordFrequencyCounter_v1.pdb
+/Volumes/Crucial X9/University/Coursework/SEM-2/OOP/c#/WordFrequencyCounter_v1/obj/Debug/net10.0/WordFrequencyCounter_v1.genruntimeconfig.cache
+/Volumes/Crucial X9/University/Coursework/SEM-2/OOP/c#/WordFrequencyCounter_v1/obj/Debug/net10.0/ref/WordFrequencyCounter_v1.dll
